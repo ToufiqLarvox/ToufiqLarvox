@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi 👋 I'm Toufiq Ahmed
 
-<!--
-**ToufiqLarvox/ToufiqLarvox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science & Engineering Student
 
-Here are some ideas to get you started:
+## 💻 Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C++
+- Java
+- SQL
+- OpenGL
+
+## 🌱 Currently Learning
+
+- Data Structures & Algorithms
+- Android Development
+- Git & GitHub
+
+## 🚀 Goal
+
+Become a Software Engineer.
+
+## 📫 GitHub
+
+https://github.com/ToufiqLarvox

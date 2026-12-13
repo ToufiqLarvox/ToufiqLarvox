@@ -12,6 +12,9 @@
 <a href="https://github.com/ToufiqLarvox">
 <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+<a href="https://toufiqlarvox-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
 
 <img src="https://komarev.com/ghpvc/?username=ToufiqLarvox&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS"/>
 

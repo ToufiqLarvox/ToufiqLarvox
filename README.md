@@ -54,19 +54,6 @@ I am a Computer Science and Engineering student with a passion for software deve
 
 ## 03 / Featured Projects
 
-### The Last Tree Journey
-
-An interactive 2D computer graphics project combining animation, visual storytelling, sound effects, and environmental awareness.
-
-**Technologies:** C++, OpenGL, FreeGLUT
-
-<a href="https://github.com/ToufiqLarvox/The-Last-Tree-Journey">
-<img src="https://img.shields.io/badge/View_Project-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
----
-## 03 / Featured Projects
-
 | Project | Description | Technologies |
 |---|---|---|
 | [The Last Tree Journey](https://github.com/ToufiqLarvox/The-Last-Tree-Journey) | Interactive 2D graphics, animation and visual storytelling | C++, OpenGL |

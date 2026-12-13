@@ -65,6 +65,26 @@ An interactive 2D computer graphics project combining animation, visual storytel
 </a>
 
 ---
+## 03 / Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [The Last Tree Journey](https://github.com/ToufiqLarvox/The-Last-Tree-Journey) | Interactive 2D graphics, animation and visual storytelling | C++, OpenGL |
+| [Personal Portfolio](https://github.com/ToufiqLarvox/ToufiqLarvox-portfolio) | Personal developer portfolio showcasing projects and skills | Web Development |
+| [School Management System](https://github.com/ToufiqLarvox/School-Management-System) | Academic school management software | C# |
+| [DSA in C++](https://github.com/ToufiqLarvox/DSA-in-CPP) | Data structures, algorithms and problem-solving | C++ |
+
+<div align="center">
+
+<a href="https://toufiqlarvox-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Explore_My_Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+
 
 ## 04 / Currently Exploring
 

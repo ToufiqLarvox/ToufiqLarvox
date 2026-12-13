@@ -38,7 +38,7 @@ I am a Computer Science and Engineering student with a passion for software deve
 ### Programming Languages & Database
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=cpp,java,mysql"/>
+<img src="https://skillicons.dev/icons?i=cpp,cs,java,mysql,html"/>
 </p>
 
 ### Development Tools & Technologies
@@ -100,7 +100,7 @@ I am a Computer Science and Engineering student with a passion for software deve
 
 ## 06 / Contribution Activity
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ToufiqLarvox&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&hide_border=true"/>
+
 
 ---
 
